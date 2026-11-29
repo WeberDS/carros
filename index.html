@@ -4,10 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Carros: Elétricos vs Combustão. Qual melhor opção pro seu bolso?</title>
-    <script src="js/script.js"></script>
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
 </head>
-
 <body> 
 
 <header>
@@ -28,31 +27,49 @@
         <p>Por outro lado, os veículos elétricos representam a revolução tecnológica e sustentável. Eles prometem zero emissões de poluentes locais, menor custo de abastecimento e manutenção, além de um funcionamento silencioso.</p>
         <p>A transição entre essas duas tecnologias levanta grandes debates sobre infraestrutura de carregamento, impacto ambiental na extração de lítio para as baterias e como será o verdadeiro futuro da nossa mobilidade.</p>
     </section>
-</main>
+
     <section id="critica">
         <h2>O que pensar antes de comprar um carro a COMBUSTÃO?</h2>
         <h1> PROS E CONTRAS:</h1>
-        <p>Facilidade para reabastecer: Rede de postos  em todo o Brasil e reabastecimento concluído em poucos minutos.i ✅</p>
-        <p>Preço inicial e manutenção acessível: Valor de compra menor no mercado nacional e facilidade para encontrar peças e mecânicos em qualquer cidade.i ✅</p>
+        <p>Facilidade para reabastecer: Rede de postos em todo o Brasil e reabastecimento concluído em poucos minutos. ✅</p>
+        <p>Preço inicial e manutenção acessível: Valor de compra menor no mercado nacional e facilidade para encontrar peças e mecânicos em qualquer cidade. ✅</p>
         <p>Custo operacional elevado: Abastecimento mais caro por quilômetro e manutenção constante com troca de óleo, filtros e correias.❌</p>
         <p>Impacto ambiental e poluição: Emissão contínua de gases poluentes e maior nível de ruído e vibração❌ </p>
-         <h2>O que pensar antes de comprar um carro ELÉTRICO?</h2>
+        
+        <h2>O que pensar antes de comprar um carro ELÉTRICO?</h2>
         <h1> PROS E CONTRAS:</h1>
         <p>Economia no dia a dia: Recarga muito mais barata por km rodado e manutenção preventiva simplificada (até 50% menor que o modelo a combustão). ✅</p>
         <p>Conforto e incentivos: Condução silenciosa com torque instantâneo, além de benefícios locais no Brasil (como redução de IPVA e isenção de rodízio).✅</p>
         <p>Alto valor de aquisição: Preço inicial de compra consideravelmente mais elevado no mercado brasileiro.❌</p>
         <p>Infraestrutura restrita em rodovias: Rede de eletropostos ainda concentrada nas capitais e grandes eixos, exigindo planejamento rigoroso para viagens longas.❌ </p>
-    <section>
+    </section>
+
+    <!-- CALCULADORA QUE ESTAVA FALTANDO NO HTML -->
+    <section id="calculadora">
+        <h2>Calcule sua Economia</h2>
+        <form id="form-economia">
+            <div class="grupo-input">
+                <label for="km-mes">Quantos km você roda por mês?</label>
+                <input type="number" id="km-mes" placeholder="Ex: 1000" step="any">
+            </div>
+
+            <div class="grupo-input">
+                <label for="preco-gasolina">Preço atual da gasolina (R$):</label>
+                <input type="number" id="preco-gasolina" placeholder="Ex: 5.89" step="any">
+            </div>
+
+            <button type="submit" id="btn-calcular">Calcular Economia</button>
+        </form>
+        <div id="resultado-calculadora"></div>
+    </section>
     
     <div class="fotosAbastecendo">
-        <img class="fotos2" src="img/gasolina1.jpg" alt="IMagem de um carro abastecendo">
+        <img class="fotos2" src="img/gasolina1.jpg" alt="Imagem de um carro abastecendo">
         <img class="fotos2" src="img/carregador1.jpg" alt="Imagem de um carro elétrico carregando na tomada">
     </div>
+</main>
 
-
-
-
-        <footer>
+<footer>
     <p>&copy; Todos os direitos reservados - Produção de Miguel Weber</p>
 </footer>
 
